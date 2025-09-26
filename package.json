@@ -1,0 +1,17 @@
+{
+  "name": "simple_bs5_starter",
+  "version": "1.0.0",
+  "description": "Starter Template for Bootstrap Websites",
+  "main": "index.js",
+  "scripts": {
+    "sass:build": "sass --no-source-map scss:css",
+    "sass:watch": "sass --no-source-map --watch scss:css"
+  },
+  "author": "Steinar Thelen",
+  "license": "MIT",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.1",
+    "bootstrap": "^5.3.8",
+    "sass": "^1.93.2"
+  }
+}
